@@ -8,33 +8,44 @@ class Solution {
         r=board.length;
         c=board[0].length;
         visit=new int[r][c];
-        for(int i=0;i<r;i++)
-        {
-            //right corner
-            if(board[i][c-1]=='O' && visit[i][c-1]==0)
-            {
-                dfs(i,c-1,board);
-            }
-            //left corner
-             if(board[i][0]=='O' && visit[i][0]==0)
-            {
-                dfs(i,0,board);
-            }
-        }
-         for(int i=0;i<c;i++)
-        {
-            //bottom
+        // for(int i=0;i<r;i++)
+        // {
+        //     //right corner
+        //     if(board[i][c-1]=='O' && visit[i][c-1]==0)
+        //     {
+        //         dfs(i,c-1,board);
+        //     }
+        //     //left corner
+        //      if(board[i][0]=='O' && visit[i][0]==0)
+        //     {
+        //         dfs(i,0,board);
+        //     }
+        // }
+        //  for(int i=0;i<c;i++)
+        // {
+        //     //bottom
            
-              if(board[r-1][i]=='O' && visit[r-1][i]==0)
-            {
-                dfs(r-1,i,board);
-            }
-            //top
-              if(board[0][i]=='O' && visit[0][i]==0)
-            {
-                dfs(0,i,board);
-            }
+        //       if(board[r-1][i]=='O' && visit[r-1][i]==0)
+        //     {
+        //         dfs(r-1,i,board);
+        //     }
+        //     //top
+        //       if(board[0][i]=='O' && visit[0][i]==0)
+        //     {
+        //     }
 
+        // }
+         for(int i=0;i<r;i++)
+        {
+            for(int j=0;j<c;j++)
+            {
+
+                if((i==0 || j==0 || i==r-1||j==c-1)&&(board[i][j]=='O' && visit[i][j]==0))
+                {
+                   
+                 dfs(i,j,board);
+                }
+            }
         }
           for(int i=0;i<r;i++)
         {
