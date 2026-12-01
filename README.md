@@ -169,6 +169,7 @@
 | [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0733-flood-fill/) | Easy |
@@ -181,6 +182,7 @@
 | [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0733-flood-fill/) | Easy |
@@ -210,6 +212,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [0684-redundant-connection](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0802-find-eventual-safe-states/) | Medium |
@@ -249,6 +252,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0210-course-schedule-ii/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Kosaraju's Algorithm
 | Problem Name | Difficulty |
