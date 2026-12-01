@@ -1,46 +1,39 @@
-
-import java.util.*;
-
 class Solution {
-
-    public boolean isBipartite(int[][] graph) {
-
-        int n = graph.length;
-
-        int[] color = new int[n];
-        Arrays.fill(color, -1);
-
-        Queue<Integer> q = new LinkedList<>();
-
-        for (int i = 0; i < n; i++) {
-
-            if (color[i] == -1) {
-
-                q.add(i);
-                color[i] = 0;
-
-                while (!q.isEmpty()) {
-
-                    int node = q.peek();
-                    q.remove();
-
-                    for (int it : graph[node]) {
-
-                        if (color[it] == -1) {
-
-                            color[it] = 1 - color[node];
-                            q.add(it);
-                        }
-
-                        else if (color[it] == color[node]) {
-
-                            return false;
-                        }
-                    }
+    int visit[];
+    public boolean dfs(int node,int [][]g,int color)
+    {
+        visit[node]=color;
+        for(int num:g[node])
+        {
+            if(visit[num]==-1)
+            {
+                if(!dfs(num,g,1-color))
+                {
+                    return false;
                 }
             }
+            else if(visit[num]==visit[node])
+            {
+                return false;
+            }
         }
-
         return true;
+    }
+
+    public boolean isBipartite(int[][] g) {
+        int n=g.length;
+        visit=new int[n];
+        Arrays.fill(visit,-1);
+        for(int i=0;i<n;i++)
+        {
+            if(visit[i]==-1)
+            {
+                if(!dfs(i, g,0))
+                {
+                    return false;
+                }
+            }
+        }    
+        return true;    
     }
 }
