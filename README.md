@@ -10,6 +10,7 @@
 | [0057-insert-interval](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0057-insert-interval/) | Medium |
 | [0078-subsets](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0078-subsets/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0204-count-primes](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0204-count-primes/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -165,6 +166,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0684-redundant-connection](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0695-max-area-of-island/) | Medium |
@@ -173,6 +175,7 @@
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0684-redundant-connection](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0695-max-area-of-island/) | Medium |
@@ -182,6 +185,7 @@
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0684-redundant-connection](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0695-max-area-of-island/) | Medium |
@@ -189,6 +193,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0695-max-area-of-island](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0733-flood-fill/) | Easy |
