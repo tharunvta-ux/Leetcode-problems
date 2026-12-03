@@ -168,6 +168,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0112-path-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0112-path-sum/) | Easy |
 | [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0207-course-schedule/) | Medium |
@@ -181,6 +182,7 @@
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0112-path-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0112-path-sum/) | Easy |
 | [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0207-course-schedule/) | Medium |
@@ -268,4 +270,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0207-course-schedule/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0112-path-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0112-path-sum/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0112-path-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0112-path-sum/) | Easy |
 <!---LeetCode Topics End-->
