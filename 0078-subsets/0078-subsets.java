@@ -1,20 +1,25 @@
 class Solution {
+   int []used;
+   List<List<Integer>>l=new ArrayList<>();
+   public void solve(int index,int []nums,ArrayList<Integer>li )
+   {
+    if(index==nums.length)
+    {
+        l.add(new ArrayList<>(li));
+        return;
+    }
+    
+        used[index]=1;
+        li.add(nums[index]);
+        solve(index+1,nums,li);
+        li.remove(li.size()-1);
+        solve(index+1,nums,li);
+    
+    
+   }
     public List<List<Integer>> subsets(int[] nums) {
-        List<List<Integer>>l=new ArrayList<>();
-        int subset=1<<nums.length;
-        for(int i=0;i<subset;i++)
-        { 
-            ArrayList<Integer>a=new ArrayList<>();
-            
-            for(int j=0;j<nums.length;j++)
-            {
-                if((i&(1<<j))!=0)
-                {
-                    a.add(nums[j]);
-                }
-            }
-            l.add(a);
-        }
+        used=new int[nums.length];
+        solve(0,nums,new ArrayList<>());
         return l;
     }
 }
