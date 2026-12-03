@@ -35,6 +35,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0001-two-sum/) | Easy |
+| [0127-word-ladder](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0127-word-ladder/) | Hard |
 | [0141-linked-list-cycle](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0141-linked-list-cycle/) | Easy |
 | [0575-distribute-candies](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0575-distribute-candies/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -136,6 +137,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0127-word-ladder](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0127-word-ladder/) | Hard |
 | [0981-time-based-key-value-store](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1189-maximum-number-of-balloons/) | Easy |
 ## Counting
@@ -184,6 +186,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0112-path-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0112-path-sum/) | Easy |
+| [0127-word-ladder](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0127-word-ladder/) | Hard |
 | [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0207-course-schedule/) | Medium |
@@ -281,4 +284,8 @@
 | ------- | ------- |
 | [0112-path-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0112-path-sum/) | Easy |
 | [0437-path-sum-iii](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0437-path-sum-iii/) | Medium |
+## Bidirectional Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0127-word-ladder](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0127-word-ladder/) | Hard |
 <!---LeetCode Topics End-->
