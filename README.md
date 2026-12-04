@@ -13,6 +13,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0130-surrounded-regions](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0130-surrounded-regions/) | Medium |
+| [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
 | [0200-number-of-islands](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0200-number-of-islands/) | Medium |
 | [0204-count-primes](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0204-count-primes/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -40,6 +41,7 @@
 | [0001-two-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0001-two-sum/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0127-word-ladder](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0127-word-ladder/) | Hard |
+| [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
 | [0141-linked-list-cycle](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0141-linked-list-cycle/) | Easy |
 | [0496-next-greater-element-i](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0496-next-greater-element-i/) | Easy |
 | [0575-distribute-candies](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0575-distribute-candies/) | Easy |
@@ -138,12 +140,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0931-minimum-falling-path-sum/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0127-word-ladder](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0127-word-ladder/) | Hard |
+| [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1189-maximum-number-of-balloons/) | Easy |
 ## Counting
@@ -309,4 +313,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
+## Brute-Force Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
 <!---LeetCode Topics End-->
