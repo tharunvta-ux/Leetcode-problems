@@ -34,6 +34,7 @@
 | [1020-number-of-enclaves](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1020-number-of-enclaves/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1288-remove-covered-intervals/) | Medium |
+| [2256-minimum-average-difference](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2256-minimum-average-difference/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -97,6 +98,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [2256-minimum-average-difference](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2256-minimum-average-difference/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
