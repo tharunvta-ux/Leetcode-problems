@@ -152,6 +152,7 @@
 | [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
