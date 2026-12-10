@@ -35,6 +35,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1288-remove-covered-intervals/) | Medium |
 | [2256-minimum-average-difference](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -50,6 +51,7 @@
 | [0981-time-based-key-value-store](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -328,4 +330,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
