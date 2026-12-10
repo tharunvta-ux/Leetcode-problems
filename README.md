@@ -76,6 +76,7 @@
 | [0292-nim-game](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0292-nim-game/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -127,6 +128,7 @@
 | [0435-non-overlapping-intervals](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0455-assign-cookies](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0455-assign-cookies/) | Easy |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -155,6 +157,7 @@
 | [0981-time-based-key-value-store](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
