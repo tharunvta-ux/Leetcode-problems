@@ -1,7 +1,7 @@
 class Solution {
     public String defangIPaddr(String a) {
 
-       a=a.replace(".","[.]");
+       a=a.replaceAll("\\.","[.]");
         return a;
     }
 }
