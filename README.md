@@ -157,6 +157,7 @@
 | [0127-word-ladder](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0127-word-ladder/) | Hard |
 | [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0981-time-based-key-value-store/) | Medium |
+| [1108-defanging-an-ip-address](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
