@@ -154,6 +154,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0058-length-of-last-word](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0058-length-of-last-word/) | Easy |
 | [0127-word-ladder](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0127-word-ladder/) | Hard |
 | [0139-word-break](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0139-word-break/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0981-time-based-key-value-store/) | Medium |
