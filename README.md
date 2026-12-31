@@ -249,6 +249,7 @@
 | [0684-redundant-connection](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/tharunvta-ux/Leetcode-problems/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
